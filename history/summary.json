@@ -13,7 +13,7 @@
     "time": 1660,
     "timeDay": 580,
     "timeWeek": 852,
-    "timeMonth": 817,
+    "timeMonth": 810,
     "timeYear": 1654,
     "dailyMinutesDown": {
       "2026-01-05": 21,
@@ -37,7 +37,7 @@
     "time": 1893,
     "timeDay": 1147,
     "timeWeek": 1466,
-    "timeMonth": 1397,
+    "timeMonth": 1389,
     "timeYear": 1807,
     "dailyMinutesDown": {
       "2025-12-24": 16,
@@ -64,7 +64,7 @@
     "time": 2349,
     "timeDay": 1101,
     "timeWeek": 5606,
-    "timeMonth": 2422,
+    "timeMonth": 2452,
     "timeYear": 2293,
     "dailyMinutesDown": {
       "2026-01-05": 18,
@@ -90,7 +90,7 @@
     "time": 1362,
     "timeDay": 1231,
     "timeWeek": 1157,
-    "timeMonth": 1106,
+    "timeMonth": 1101,
     "timeYear": 1290,
     "dailyMinutesDown": {
       "2025-12-20": 31,
@@ -106,16 +106,16 @@
     "url": "https://shiftopie.org",
     "icon": "https://icons.duckduckgo.com/ip3/shiftopie.org.ico",
     "slug": "shiftopie-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.39%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.37%",
     "time": 1763,
     "timeDay": 1580,
     "timeWeek": 1712,
-    "timeMonth": 1663,
+    "timeMonth": 1653,
     "timeYear": 1714,
     "dailyMinutesDown": {
       "2025-12-29": 46,
@@ -173,7 +173,8 @@
       "2026-09-01": 31,
       "2026-09-04": 221,
       "2026-09-06": 255,
-      "2026-09-12": 113
+      "2026-09-12": 113,
+      "2026-12-19": 0
     }
   },
   {
@@ -190,7 +191,7 @@
     "time": 530,
     "timeDay": 306,
     "timeWeek": 435,
-    "timeMonth": 409,
+    "timeMonth": 405,
     "timeYear": 510,
     "dailyMinutesDown": {
       "2026-07-27": 202
